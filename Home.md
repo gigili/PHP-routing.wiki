@@ -1,3 +1,1 @@
-Welcome to the PHP routing documentation!
-
-The documentation for this project is auto generated from the source code using github actions
+Auto generated documentation from the source dock block comments can be found at [PHP Routing Docs](https://gigili.github.io/PHP-routing/)
